@@ -1,0 +1,101 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ----------------------< com.joygreets:joygreets >-----------------------
+[INFO] Building joygreets 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> spring-boot:3.1.0:run (default-cli) > test-compile @ joygreets >>>
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ joygreets ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ joygreets ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ joygreets ---
+[INFO] skip non existing resourceDirectory c:\Users\Disha\Desktop\Project_Sem8\JoyGreets\backend\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.11.0:testCompile (default-testCompile) @ joygreets ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] <<< spring-boot:3.1.0:run (default-cli) < test-compile @ joygreets <<<
+[INFO] 
+[INFO] 
+[INFO] --- spring-boot:3.1.0:run (default-cli) @ joygreets ---
+[INFO] Attaching agents: []
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.1.0)
+
+2026-02-23T17:18:18.201+05:30  INFO 14680 --- [           main] com.joygreets.JoygreetsApplication       : Starting JoygreetsApplication using Java 21.0.10 with PID 14680 (C:\Users\Disha\Desktop\Project_Sem8\JoyGreets\backend\target\classes started by Disha in c:\Users\Disha\Desktop\Project_Sem8\JoyGreets\backend)
+2026-02-23T17:18:18.204+05:30  INFO 14680 --- [           main] com.joygreets.JoygreetsApplication       : No active profile set, falling back to 1 default profile: "default"
+2026-02-23T17:18:19.087+05:30  INFO 14680 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-02-23T17:18:19.211+05:30  INFO 14680 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 113 ms. Found 15 JPA repository interfaces.
+2026-02-23T17:18:19.899+05:30  INFO 14680 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8081 (http)
+2026-02-23T17:18:19.909+05:30  INFO 14680 --- [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-02-23T17:18:19.911+05:30  INFO 14680 --- [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.8]
+2026-02-23T17:18:20.144+05:30  INFO 14680 --- [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-02-23T17:18:20.145+05:30  INFO 14680 --- [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1869 ms
+2026-02-23T17:18:20.180+05:30  INFO 14680 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-02-23T17:18:20.475+05:30  INFO 14680 --- [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:joygreets user=SA
+2026-02-23T17:18:20.477+05:30  INFO 14680 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-02-23T17:18:20.487+05:30  INFO 14680 --- [           main] o.s.b.a.h2.H2ConsoleAutoConfiguration    : H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:joygreets'
+2026-02-23T17:18:20.630+05:30  INFO 14680 --- [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-02-23T17:18:20.684+05:30  INFO 14680 --- [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.2.2.Final
+2026-02-23T17:18:20.686+05:30  INFO 14680 --- [           main] org.hibernate.cfg.Environment            : HHH000406: Using bytecode reflection optimizer
+2026-02-23T17:18:20.842+05:30  INFO 14680 --- [           main] o.h.b.i.BytecodeProviderInitiator        : HHH000021: Bytecode provider name : bytebuddy
+2026-02-23T17:18:20.987+05:30  INFO 14680 --- [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-02-23T17:18:21.025+05:30  INFO 14680 --- [           main] org.hibernate.orm.dialect                : HHH035001: Using dialect: org.hibernate.dialect.H2Dialect, version: 2.1.214
+2026-02-23T17:18:21.322+05:30  INFO 14680 --- [           main] o.h.b.i.BytecodeProviderInitiator        : HHH000021: Bytecode provider name : bytebuddy
+2026-02-23T17:18:22.264+05:30  INFO 14680 --- [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+Hibernate: drop table if exists tblbusiness cascade 
+Hibernate: drop table if exists tblcategories cascade 
+Hibernate: drop table if exists tblcontacts cascade 
+Hibernate: drop table if exists tblforgotpassword cascade 
+Hibernate: drop table if exists tbllogs cascade 
+Hibernate: drop table if exists tblotps cascade 
+Hibernate: drop table if exists tblreports cascade 
+Hibernate: drop table if exists tblsavedpost cascade 
+Hibernate: drop table if exists tblsetting cascade 
+Hibernate: drop table if exists tblsocialmedia cascade 
+Hibernate: drop table if exists tblsuperadmins cascade 
+Hibernate: drop table if exists tbltags cascade 
+Hibernate: drop table if exists tbltemplate cascade 
+Hibernate: drop table if exists tblusers cascade 
+Hibernate: drop table if exists tblwhatsapptemplate cascade 
+Hibernate: create table tblbusiness (id integer generated by default as identity, is_active boolean, is_default boolean, is_delete boolean, user_id integer, created_at timestamp(6), bussiness_type varchar(100), designation varchar(100), bussiness_name varchar(500), business_logo varchar(255), primary key (id))
+Hibernate: create table tblcategories (display_order integer, id integer generated by default as identity, is_active boolean, is_default boolean, is_delete boolean, user_id integer, created_at timestamp(6), category_name varchar(100), primary key (id))
+Hibernate: create table tblcontacts (id integer generated by default as identity, is_active boolean, is_deleted boolean, isd_delivered boolean, source_type integer, user_id integer, user_role integer, anniversary_date timestamp(6), birth_date timestamp(6), created_at timestamp(6), joining_date timestamp(6), updated_at timestamp(6), gender varchar(10), mobile_no varchar(15), mobile_no2 varchar(15), company_name varchar(50), designation varchar(100), name varchar(100), profession varchar(100), email_id varchar(150), address nvarchar(MAX), categoryid nvarchar(MAX), image_path nvarchar(MAX), person_tag nvarchar(MAX), primary key (id))
+Hibernate: create table tblforgotpassword (id integer generated by default as identity, user_id integer, user_role integer, created_at timestamp(6), email nvarchar(MAX), token nvarchar(MAX), primary key (id))
+Hibernate: create table tbllogs (event_type integer, id integer generated by default as identity, is_admin_notified boolean, is_email_sent boolean, is_whats_app_sent boolean, person_id integer, created_at timestamp(6), event_date timestamp(6), sent_date timestamp(6), person_phone varchar(15), person_name varchar(100), person_email varchar(150), status_message varchar(300), primary key (id))
+Hibernate: create table tblotps (otp_id integer generated by default as identity, created_date_time timestamp(6), used_date_time timestamp(6), otp varchar(15), send_to varchar(100), whereotpused varchar(100), primary key (otp_id))
+Hibernate: create table tblreports (id integer generated by default as identity, person_id integer, sent_by_scheduler boolean, sent_manually boolean, user_id integer, user_role integer, was_delivered boolean, was_sent_via_email boolean, was_sent_via_whats_app boolean, time_sent timestamp(6), message nvarchar(MAX), primary key (id))
+Hibernate: create table tblsavedpost (event_type integer, id integer generated by default as identity, is_active boolean, is_delete boolean, person_id integer, user_id integer, created_at timestamp(6), media_type varchar(50), template_name varchar(50), body_data nvarchar(MAX), button nvarchar(MAX), "content" nvarchar(MAX), image_path varchar(255), primary key (id))
+Hibernate: create table tblsetting (id integer generated by default as identity, self_notified boolean, sheduler_time time(6), user_id integer, user_role integer, scheduler_time_zone nvarchar(MAX), primary key (id))
+Hibernate: create table tblsocialmedia (contact_id integer, id integer generated by default as identity, platform_enum integer, created_at timestamp(6), updated_at timestamp(6), platform_url nvarchar(MAX), primary key (id))
+Hibernate: create table tblsuperadmins (id integer generated by default as identity, is_active boolean, is_delete boolean, role integer, created_at timestamp(6), mobile_number varchar(15), password varchar(15), email varchar(50), name varchar(50), address nvarchar(MAX), primary key (id))
+Hibernate: create table tbltags (is_active boolean, is_default boolean, is_deleted boolean, tag_id integer generated by default as identity, user_id integer, created_at timestamp(6), updated_at timestamp(6), tag_name varchar(50), primary key (tag_id))
+Hibernate: create table tbltemplate (event_type integer, id integer generated by default as identity, is_active boolean, is_default boolean, is_delete boolean, is_selected boolean, user_role integer, userid integer, created_at timestamp(6), template_name varchar(50), template_code nvarchar(MAX), primary key (id))
+Hibernate: create table tblusers (businessid integer, created_by integer, id integer generated by default as identity, is_active boolean, is_super_admin boolean, mpin integer, profession integer, user_refernce integer, user_role integer, created_at timestamp(6), google_token_updated_at timestamp(6), modified_at timestamp(6), address nvarchar(MAX), app_version nvarchar(MAX), google_access_token nvarchar(MAX), google_refresh_token nvarchar(MAX), password nvarchar(MAX), token nvarchar(MAX), user_email nvarchar(MAX), user_name nvarchar(MAX), user_phone nvarchar(MAX), user_photo nvarchar(MAX), primary key (id))
+Hibernate: create table tblwhatsapptemplate (created_by integer, event_type integer, id integer generated by default as identity, is_active boolean, is_default boolean, is_delete boolean, modified_by integer, created_date timestamp(6), modified_date timestamp(6), whats_app_template_name varchar(50), body_data nvarchar(MAX), button nvarchar(MAX), "content" nvarchar(MAX), media_type nvarchar(MAX), primary key (id))
+2026-02-23T17:18:22.336+05:30  INFO 14680 --- [           main] o.h.t.s.i.e.GenerationTargetToDatabase   : HHH000476: Executing script '[injected ScriptSourceInputNonExistentImpl script]'
+2026-02-23T17:18:22.341+05:30  INFO 14680 --- [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-02-23T17:18:22.943+05:30  WARN 14680 --- [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-02-23T17:18:23.345+05:30  INFO 14680 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8081 (http) with context path ''
+2026-02-23T17:18:23.361+05:30  INFO 14680 --- [           main] com.joygreets.JoygreetsApplication       : Started JoygreetsApplication in 5.657 seconds (process running for 6.539)
+2026-02-23T17:19:22.481+05:30  INFO 14680 --- [nio-8081-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-02-23T17:19:22.481+05:30  INFO 14680 --- [nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-02-23T17:19:22.484+05:30  INFO 14680 --- [nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 3 ms
+Hibernate: select u1_0.id,u1_0.address,u1_0.app_version,u1_0.businessid,u1_0.created_at,u1_0.created_by,u1_0.google_access_token,u1_0.google_refresh_token,u1_0.google_token_updated_at,u1_0.is_active,u1_0.is_super_admin,u1_0.modified_at,u1_0.mpin,u1_0.password,u1_0.profession,u1_0.token,u1_0.user_email,u1_0.user_name,u1_0.user_phone,u1_0.user_photo,u1_0.user_refernce,u1_0.user_role from tblusers u1_0
+2026-02-23T19:19:18.096+05:30  WARN 14680 --- [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1h27m56s981ms734µs).
+2026-02-24T01:22:43.580+05:30  WARN 14680 --- [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=6h3m25s506ms176µs).
+2026-02-24T07:27:34.537+05:30  WARN 14680 --- [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=6h3m20s936ms781µs999ns).
+2026-02-24T11:16:39.279+05:30  WARN 14680 --- [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=3h47m4s718ms747µs400ns).
+^C

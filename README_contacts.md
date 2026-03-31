@@ -1,0 +1,1 @@
+'To show login page: Open browser to http://localhost:3007/ (or current Vite port). If dashboard shows, run: localStorage.removeItem("token"); localStorage.clear(); Then refresh. Login unchanged, works with backend /api/users/login endpoint. Contact CRUD ready post-login.' 

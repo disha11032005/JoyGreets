@@ -1,0 +1,157 @@
+/* ================= LAYOUT ================= */
+.dashboard-layout {
+  display: flex;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* ================= SIDEBAR ================= */
+.sidebar {
+  width: 220px;
+  min-width: 220px;
+  height: 100vh;
+  background: #0f4c81;
+  color: white;
+
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+}
+
+/* Scrollbar */
+.sidebar::-webkit-scrollbar {
+  width: 5px;
+}
+.sidebar::-webkit-scrollbar-thumb {
+  background: rgba(255,255,255,0.3);
+  border-radius: 10px;
+}
+
+/* Logo */
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+  padding: 20px;
+}
+
+/* ================= MENU ================= */
+.menu {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* Menu item spacing */
+.menu li {
+  margin: 5px 0;
+}
+
+/* ================= MAIN MENU LINK ================= */
+.menu-link {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 20px;
+  color: white;
+  text-decoration: none;
+  font-size: 15px;
+  border-radius: 6px;
+  transition: 0.2s;
+}
+
+/* Hover */
+.menu-link:hover {
+  background: rgba(255,255,255,0.1);
+}
+
+/* ACTIVE MAIN */
+.menu-link.active {
+  background: rgba(255,255,255,0.2);
+  border-left: 4px solid #fff;
+}
+
+/* ================= MASTER HEADER ================= */
+.menu span {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 20px;
+  cursor: pointer;
+}
+
+/* ================= SUBMENU ================= */
+.submenu {
+  list-style: none;
+  padding-left: 20px;
+  margin-top: 5px;
+}
+
+/* Submenu link */
+.submenu-link {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 20px;
+  color: #ccc;
+  text-decoration: none;
+  font-size: 14px;
+  border-radius: 6px;
+  transition: 0.2s;
+}
+
+/* Hover */
+.submenu-link:hover {
+  background: rgba(255,255,255,0.1);
+  color: white;
+}
+
+/* ACTIVE SUBMENU */
+.submenu-link.active {
+  background: rgba(255,255,255,0.2);
+  border-left: 4px solid #fff;
+  color: white;
+  font-weight: 500;
+}
+
+/* ================= MAIN CONTENT ================= */
+.main {
+  flex: 1;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #f5f6fa;
+}
+
+/* ================= TOPBAR ================= */
+.topbar {
+  background: white;
+  padding: 15px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.top-actions {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.topbar button {
+  padding: 6px 12px;
+  border: none;
+  background: #ff4d4f;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* ================= PAGE CONTENT ================= */
+.content {
+  flex: 1;
+  padding: 20px;
+  overflow-y: auto;
+  height: calc(100vh - 60px);
+}
